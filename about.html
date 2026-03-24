@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Nayesha Healthcare</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <style>
+        /* Shared Styles from home2.html */
+        :root {
+            --primary-blue: #0056b3;
+            --secondary-blue: #003d80;
+            --accent-light: #e7f1ff;
+        }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+         .section-padding { padding: 80px 0; }
+         .navbar-brand { font-weight: 800; color: var(--primary-blue); letter-spacing: -1px; }
+        .btn-primary { background-color: var(--primary-blue); border: none; padding: 12px 30px; border-radius: 8px; }
+/* Service Dropdown Styling */
+.navbar .dropdown-menu {
+    border-radius: 12px;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+.dropdown-item {
+    padding: 10px 20px;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+    color: #444;
+}
+
+.dropdown-item:hover {
+    background-color: var(--accent-light);
+    color: var(--primary-blue);
+    transform: translateX(5px);
+}
+
+/* Enable Hover on Desktop */
+@media (min-width: 992px) {
+    .nav-item.dropdown:hover .dropdown-menu {
+        display: block;
+        animation: fadeIn 0.3s ease;
+    }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+        /* --- Hero Section --- */
+        .about-hero {
+            background: linear-gradient(rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.8)), 
+                        url('https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=1200');
+            background-size: cover;
+            background-position: center;
+            padding: 120px 0;
+            color: white;
+            text-align: center;
+        }
+
+        /* --- Content Cards --- */
+        .content-card {
+            border: none;
+            border-radius: 20px;
+            padding: 40px;
+            background: white;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            height: 100%;
+            transition: transform 0.3s ease;
+        }
+        .content-card:hover { transform: translateY(-5px); }
+
+        .section-tag {
+            color: var(--primary-blue);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.8rem;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        /* --- Leadership --- */
+        .team-img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 20px;
+            margin-bottom: 20px;
+        }
+
+        footer { background: #0a192f; color: white; padding: 60px 0 20px; }
+    </style>
+</head>
+<body>
+
+    <nav id="main-nav" class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fs-3" href="home2.html">Nayesha <span class="text-dark">Healthcare</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto fw-semibold">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active text-primary" href="about.html">About Us</a></li>
+                   <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="servicesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Services
+                    </a>
+                    <ul class="dropdown-menu border-0 shadow-sm" aria-labelledby="servicesDropdown">
+                        <li><a class="dropdown-item" href="planning.html">Turnkey Project Management</a></li>
+                        <li><a class="dropdown-item" href="manage.html">Hospital Management Outsourcing</a></li>
+                        <li><a class="dropdown-item" href="acc.html">Accrediations</a></li>
+                    </ul>
+                </li>
+                     <li class="nav-item"><a class="nav-link" href="achiev.html">Achievement</a></li>
+                    <li class="nav-item"><a class="nav-link" href="faq.html">FAQs</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link btn btn-primary text-white ms-lg-3 px-4" href="tel:+918454831188">+91 8454831188</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="about-hero">
+        <div class="container">
+            <h1 class="display-3 fw-bolder">About Us</h1>
+            <p class="lead">With 10+ Years of Experience in Futuristic Healthcare</p>
+        </div>
+    </header>
+
+    <section class="py-5">
+        <div class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&q=80&w=800" class="img-fluid rounded-4 shadow" alt="Healthcare Innovation">
+                </div>
+                <div class="col-lg-6 ps-lg-5">
+                    <span class="section-tag">About Company</span>
+                    <h2 class="fw-bold mb-4">A Futuristic Hospital Management Consultancy</h2>
+                    <p class="lead text-primary fw-bold">We are one of the few companies in India with accreditation.</p>
+                    <p>Nayesha entails SMART hospital solutions through technology-led innovation. Our approach includes green buildings, state-of-the-art automation, and ergonomically designed hospital rooms, furniture, and facilities.</p>
+                    <p>Our bespoke software solutions ensure seamless operations for the hospital and a hassle-free experience for the patients, strengthening hospital goodwill while ensuring architectural and engineering excellence.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-light">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <span class="section-tag">Why Choose Us</span>
+                <h2 class="fw-bold">Generation Next SMART Solutions</h2>
+            </div>
+            <div class="row g-4 text-center">
+                <div class="col-md-4">
+                    <div class="content-card">
+                        <i class="fas fa-chart-line fa-3x text-primary mb-4"></i>
+                        <p class="fw-bold">Economically viable, scalable, and technologically advanced solutions.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="content-card">
+                        <i class="fas fa-hospital fa-3x text-primary mb-4"></i>
+                        <p class="fw-bold">World class patient care infrastructure built to NABH Accreditation norms.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="content-card">
+                        <i class="fas fa-users-cog fa-3x text-primary mb-4"></i>
+                        <p class="fw-bold">Experienced professionals to handle every aspect of the project.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container py-5">
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="content-card border-top  border-4">
+                        <h4 class="fw-bold mb-3">VISION</h4>
+                        <p class="small">To provide quality services that exceed the expectations of our esteemed clients.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="content-card border-top border-4">
+                        <h4 class="fw-bold mb-3">MISSION</h4>
+                        <p class="small">To build long term relationship with our clients and provide exceptional quality consulting services.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="content-card border-top border-4">
+                        <h4 class="fw-bold mb-3">CORE VALUES</h4>
+                        <p class="small">Treating clients with respect. Growing through creativity, invention, and honesty.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="content-card border-top border-4">
+                        <h4 class="fw-bold mb-3">PURPOSE</h4>
+                        <p class="small">To be a leader in Healthcare management industry by providing SMART hospital solutions.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-white">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <span class="section-tag">Leadership</span>
+                <h2 class="fw-bold">Our Experienced Team</h2>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-5 col-lg-4 text-center">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=400" class="team-img shadow" alt="Adam Clinton">
+                    <h5 class="fw-bold">Adam Clinton</h5>
+                    <p class="text-primary fw-bold">Ceo & Founder</p>
+                </div>
+                <div class="col-md-5 col-lg-4 text-center">
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=400" class="team-img shadow" alt="Homer Donnie">
+                    <h5 class="fw-bold">Homer Donnie</h5>
+                    <p class="text-primary fw-bold">Managing Director</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="row g-4 mb-5">
+                <div class="col-lg-4">
+                    <h3 class="fw-bold mb-4">Nayesha Healthcare</h3>
+                    <p class="text-white-50 ">Transforming healthcare infrastructure and management with 10+ years of domain expertise.</p>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="fw-bold mb-4">Quick Links</h5>
+                    <ul class="list-unstyled text-secondary-emphasis">
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Hospital Designing</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">NABH Accreditation</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">HR Recruitment</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="fw-bold mb-4">Contact Us</h5>
+                    <p class="mb-1 text-white-50"><i class="bi bi-geo-alt me-2"></i> Maharashtra, India</p>
+                    <p class="mb-1 text-white-50"><i class="bi bi-envelope me-2"></i> info@nayesha.com</p>
+                    <p class="mb-1 text-white-50"><i class="bi bi-telephone me-2"></i> +91 8454831188</p>
+                </div>
+            </div>
+            <hr class="border-secondary">
+            <div class="text-center text-white-50 pt-3">
+                <small>© 2026 Nayesha Healthcare Pvt. Ltd. | Quality Care With Personal Touch</small>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

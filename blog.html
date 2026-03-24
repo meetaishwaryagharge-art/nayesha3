@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | Nayesha Healthcare</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <style>
+        /* Referencing Index Page Color Codes */
+       :root {
+            --primary-blue: #0056b3;
+            --secondary-blue: #003d80;
+            --accent-light: #e7f1ff;
+        }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        .hero-gradient {
+            background: linear-gradient(135deg, #ffffff 0%, #f0f7ff 100%);
+            padding: 100px 0 60px;
+        }
+        .section-padding { padding: 80px 0; }
+        .navbar-brand { font-weight: 800; color: var(--primary-blue); letter-spacing: -1px; }
+        .btn-primary { background-color: var(--primary-blue); border: none; padding: 12px 30px; border-radius: 8px; }
+        .navbar .dropdown-menu {
+    border-radius: 12px;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+.dropdown-item {
+    padding: 10px 20px;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+    color: #444;
+}
+
+.dropdown-item:hover {
+    background-color: var(--accent-light);
+    color: var(--primary-blue);
+    transform: translateX(5px);
+}
+
+/* Enable Hover on Desktop */
+@media (min-width: 992px) {
+    .nav-item.dropdown:hover .dropdown-menu {
+        display: block;
+        animation: fadeIn 0.3s ease;
+    }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+        footer { background: #0a192f; color: white; padding: 60px 0 20px; }
+        /* Blog Card Styling */
+        .blog-card {
+            border: none;
+            border-radius: 20px;
+            transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+            background: #fff;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            overflow: hidden;
+            height: 100%;
+        }
+        .blog-card:hover { 
+            transform: translateY(-10px); 
+            box-shadow: 0 20px 40px rgba(30, 64, 175, 0.1); 
+        }
+        
+        .blog-img-container {
+            height: 220px;
+            overflow: hidden;
+            position: relative;
+        }
+        .blog-img-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+        .blog-card:hover .blog-img-container img {
+            transform: scale(1.1);
+        }
+
+        .date-badge {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background: white;
+            padding: 8px 15px;
+            border-radius: 12px;
+            text-align: center;
+            font-weight: 700;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+       
+    </style>
+</head>
+<body>
+
+    <nav id="main-nav" class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fs-3" href="index.html">Nayesha <span class="text-dark">Healthcare</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto fw-semibold">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="servicesDropdown" role="button" data-bs-toggle="dropdown">Services</a>
+                        <ul class="dropdown-menu border-0 shadow-sm">
+                            <li><a class="dropdown-item" href="planning.html">Turnkey Project Management</a></li>
+                            <li><a class="dropdown-item" href="manage.html">Hospital Management Outsourcing</a></li>
+                            <li><a class="dropdown-item" href="acc.html">Accreditations</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="achiev.html">Achievement</a></li>
+                    <li class="nav-item"><a class="nav-link" href="faq.html">FAQs</a></li>
+                    <li class="nav-item"><a class="nav-link active text-primary" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link btn btn-primary text-white ms-lg-3 px-4" href="tel:+918454831188">+91 8454831188</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-gradient">
+        <div class="container text-center">
+            <span class="badge bg-primary-subtle text-primary mb-3 px-3 py-2 rounded-pill">Insights & Updates</span>
+            <h1 class="display-4 fw-bold mb-3">Healthcare <span class="text-primary">Knowledge Hub</span></h1>
+            <p class="lead text-muted max-w-2xl mx-auto mb-4">Stay updated with the latest trends in hospital management and accreditation.</p>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb justify-content-center text-uppercase small fw-bold">
+                    <li class="breadcrumb-item"><a href="index.html" class="text-decoration-none">Home</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Blog</li>
+                </ol>
+            </nav>
+        </div>
+    </header>
+
+    <main class="py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <article class="blog-card">
+                        <div class="blog-img-container">
+                            <div class="date-badge">12 <br><small>MAR</small></div>
+                            <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=800" alt="Hospital Management">
+                        </div>
+                        <div class="card-body p-4">
+                            <span class="text-primary fw-bold small text-uppercase">Management</span>
+                            <h4 class="fw-bold my-2">Optimizing Hospital ROI</h4>
+                            <p class="text-muted small">Learn how advanced design and automation can significantly reduce operational costs...</p>
+                            <a href="#" class="text-primary fw-bold text-decoration-none small">READ MORE <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <article class="blog-card">
+                        <div class="blog-img-container">
+                            <div class="date-badge">08 <br><small>MAR</small></div>
+                            <img src="https://images.unsplash.com/photo-1538108197017-c1b89c0ef31c?auto=format&fit=crop&q=80&w=800" alt="NABH Guidelines">
+                        </div>
+                        <div class="card-body p-4">
+                            <span class="text-primary fw-bold small text-uppercase">Accreditation</span>
+                            <h4 class="fw-bold my-2">NABH 5th Edition Updates</h4>
+                            <p class="text-muted small">Key changes you need to know for your upcoming hospital accreditation process...</p>
+                            <a href="#" class="text-primary fw-bold text-decoration-none small">READ MORE <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <article class="blog-card">
+                        <div class="blog-img-container">
+                            <div class="date-badge">01 <br><small>MAR</small></div>
+                            <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&q=80&w=800" alt="Smart Technology">
+                        </div>
+                        <div class="card-body p-4">
+                            <span class="text-primary fw-bold small text-uppercase">Technology</span>
+                            <h4 class="fw-bold my-2">AI in Patient Care</h4>
+                            <p class="text-muted small">How smart systems are transforming patient history records and billing efficiency...</p>
+                            <a href="#" class="text-primary fw-bold text-decoration-none small">READ MORE <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <nav class="mt-5">
+                <ul class="pagination justify-content-center">
+                    <li class="page-item disabled"><a class="page-link shadow-none" href="#">Previous</a></li>
+                    <li class="page-item active"><a class="page-link bg-primary border-primary shadow-none" href="#">1</a></li>
+                    <li class="page-item"><a class="page-link text-primary shadow-none" href="#">2</a></li>
+                    <li class="page-item"><a class="page-link text-primary shadow-none" href="#">Next</a></li>
+                </ul>
+            </nav>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="row g-4 mb-5">
+                <div class="col-lg-4">
+                    <h3 class="fw-bold mb-4">Nayesha Healthcare</h3>
+                    <p class="text-white-50">Transforming healthcare infrastructure and management with 10+ years of domain expertise.</p>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="fw-bold mb-4">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="index.html" class="text-white-50 text-decoration-none">Hospital Designing</a></li>
+                        <li class="mb-2"><a href="acc.html" class="text-white-50 text-decoration-none">NABH Accreditation</a></li>
+                        <li class="mb-2"><a href="about.html" class="text-white-50 text-decoration-none">About Us</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="fw-bold mb-4">Contact Us</h5>
+                    <p class="mb-1 text-white-50"><i class="bi bi-geo-alt me-2"></i> Mumbai, Maharashtra, India</p>
+                    <p class="mb-1 text-white-50"><i class="bi bi-envelope me-2"></i> info@nayesha.com</p>
+                    <p class="mb-1 text-white-50"><i class="bi bi-telephone me-2"></i> +91 8454831188</p>
+                </div>
+            </div>
+            <hr class="border-secondary">
+            <div class="text-center text-white-50 pt-3">
+                <small>© 2026 Nayesha Healthcare Pvt. Ltd. | Quality Care With Personal Touch</small>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

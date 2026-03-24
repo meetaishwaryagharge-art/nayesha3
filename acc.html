@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NABH & NABL Accreditation | Nayesha Healthcare</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <style>
+        /* Global & Color Variables */
+         :root {
+            --primary-blue: #0056b3;
+            --secondary-blue: #003d80;
+            --accent-light: #e7f1ff;
+        }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        .hero-gradient {
+            background: linear-gradient(135deg, #ffffff 0%, #f0f7ff 100%);
+            padding: 100px 0 60px;
+        }
+        .section-padding { padding: 80px 0; }
+        .navbar-brand { font-weight: 800; color: var(--primary-blue); letter-spacing: -1px; }
+        .btn-primary { background-color: var(--primary-blue); border: none; padding: 12px 30px; border-radius: 8px; }
+        .navbar .dropdown-menu {
+    border-radius: 12px;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+.dropdown-item {
+    padding: 10px 20px;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+    color: #444;
+}
+
+.dropdown-item:hover {
+    background-color: var(--accent-light);
+    color: var(--primary-blue);
+    transform: translateX(5px);
+}
+
+/* Enable Hover on Desktop */
+@media (min-width: 992px) {
+    .nav-item.dropdown:hover .dropdown-menu {
+        display: block;
+        animation: fadeIn 0.3s ease;
+    }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+        footer { background: #0a192f; color: white; padding: 60px 0 20px; }
+
+
+        /* Hero Section Styling */
+        .hero-banner {
+            background: linear-gradient(135deg, #f8faff 0%, #e7f1ff 100%);
+            padding: 100px 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-banner::after {
+            content: '';
+            position: absolute;
+            right: -100px;
+            top: -100px;
+            width: 400px;
+            height: 400px;
+            background: rgba(0, 86, 179, 0.03);
+            border-radius: 50%;
+        }
+
+        /* Buttons */
+        .btn-accreditation {
+            background-color: var(--primary-blue);
+            color: white;
+            padding: 16px 40px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 700;
+            display: inline-block;
+            transition: all 0.3s ease;
+            border: none;
+        }
+        
+        .btn-accreditation:hover {
+            background-color: var(--secondary-blue);
+            color: white;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0, 86, 179, 0.2);
+        }
+
+        /* Cards and Features */
+        .accreditation-card {
+            border: none;
+            border-radius: 24px;
+            background: #ffffff;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.06);
+            transition: 0.4s ease;
+        }
+
+        .feature-icon-box {
+            width: 60px;
+            height: 60px;
+            background: var(--accent-light);
+            color: var(--primary-blue);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 15px;
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+
+        .highlight-text { color: var(--primary-blue); font-weight: 600; }
+        .section-padding { padding: 90px 0; }
+        
+       
+    </style>
+</head>
+<body>
+
+    <nav id="main-nav" class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fs-3" href="index.html">Nayesha <span class="text-dark">Healthcare</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+             <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto fw-semibold">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link " href="about.html">About Us</a></li>
+                   <li class="nav-item dropdown">
+                    <a class="nav-link  active text-primary dropdown-toggle" href="#" id="servicesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Services
+                    </a>
+                    <ul class="dropdown-menu border-0 shadow-sm" aria-labelledby="servicesDropdown">
+                        <li><a class="dropdown-item" href="planning.html">Turnkey Project Management</a></li>
+                        <li><a class="dropdown-item" href="manage.html">Hospital Management Outsourcing</a></li>
+                        <li><a class="dropdown-item" href="acc.html">Accrediations</a></li>
+                    </ul>
+                </li>
+                     <li class="nav-item"><a class="nav-link" href="achiev.html">Achievement</a></li>
+                    <li class="nav-item"><a class="nav-link" href="faq.html">FAQs</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link btn btn-primary text-white ms-lg-3 px-4" href="tel:+918454831188">+91 8454831188</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-banner">
+        <div class="container text-center">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <h6 class="text-primary fw-bold text-uppercase mb-3 tracking-wider" style="letter-spacing: 2px;">Accreditation Solutions</h6>
+                    <h1 class="display-3 fw-bold mb-4">Achieve <span class="text-primary">NABH/NABL</span> <br>Accreditation With Ease!</h1>
+                    <p class="lead mb-5 text-muted mx-auto" style="max-width: 700px;">Expert guidance to transform your healthcare facility through globally recognized standards and stress-free implementation.</p>
+                    <a href="tel:+918454831188" class="btn-accreditation shadow-lg">Get Your Accreditation Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-6">
+                    <div class="pe-lg-5">
+                        <h2 class="display-5 fw-bold mb-4">Quality Standards & Excellence</h2>
+                        <p class="fs-5 mb-4 text-muted">Getting your hospital accredited is a <span class="text-danger fw-bold">stressful task</span>. However, in today's landscape, it cannot be ignored.</p>
+                        <p class="mb-4">Nayesha steps up to <span class="highlight-text">relieve you of this stress</span> so you can focus on curing and helping your patients and providing invaluable service to the society.</p>
+                        
+                        <div class="d-flex align-items-start p-4 bg-light rounded-4 border-start border-primary border-4">
+                            <i class="bi bi-person-badge fs-1 text-primary me-4"></i>
+                            <div>
+                                <h5 class="fw-bold mb-1">Dr. Vitthal Kandekar</h5>
+                                <p class="small text-muted mb-0">Specialist in implementation of Quality tools like TQM, 5S, ISO, and 6-Sigma in the healthcare sector.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card accreditation-card p-5 border-0">
+                        <h3 class="fw-bold mb-4 text-center">Why Choose Us?</h3>
+                        <div class="row g-4">
+                            <div class="col-12">
+                                <div class="d-flex align-items-center">
+                                    <div class="bg-primary text-white rounded-circle p-2 me-3" style="width: 35px; height: 35px; display: flex; align-items: center; justify-content: center;">
+                                        <i class="bi bi-check2"></i>
+                                    </div>
+                                    <span class="fw-semibold">10+ Years of Experience</span>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="d-flex align-items-center">
+                                    <div class="bg-primary text-white rounded-circle p-2 me-3" style="width: 35px; height: 35px; display: flex; align-items: center; justify-content: center;">
+                                        <i class="bi bi-check2"></i>
+                                    </div>
+                                    <span class="fw-semibold">Expert Architectural & Technical Team</span>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="d-flex align-items-center">
+                                    <div class="bg-primary text-white rounded-circle p-2 me-3" style="width: 35px; height: 35px; display: flex; align-items: center; justify-content: center;">
+                                        <i class="bi bi-check2"></i>
+                                    </div>
+                                    <span class="fw-semibold">Projects in Tier 2 and Tier 3 Cities</span>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="d-flex align-items-center">
+                                    <div class="bg-primary text-white rounded-circle p-2 me-3" style="width: 35px; height: 35px; display: flex; align-items: center; justify-content: center;">
+                                        <i class="bi bi-check2"></i>
+                                    </div>
+                                    <span class="fw-semibold">Dedicated Focus on NABH Standards</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding bg-light">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">Our Standards of Excellence</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="p-5 bg-white rounded-4 shadow-sm h-100 transition-up">
+                        <div class="feature-icon-box"><i class="bi bi-hospital"></i></div>
+                        <h4 class="fw-bold text-primary mb-3">NABH Standards</h4>
+                        <p class="text-muted">Comprehensive planning for your new hospital projects to meet strict NABH compliance right from the foundation.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-5 bg-white rounded-4 shadow-sm h-100 transition-up">
+                        <div class="feature-icon-box"><i class="bi bi-mortarboard"></i></div>
+                        <h4 class="fw-bold text-primary mb-3">Quality Training</h4>
+                        <p class="text-muted">Master exceptional patient care delivery with our specialized Training Service Excellence Modules.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-5 bg-white rounded-4 shadow-sm h-100 transition-up">
+                        <div class="feature-icon-box"><i class="bi bi-heart-pulse"></i></div>
+                        <h4 class="fw-bold text-primary mb-3">Patient First</h4>
+                        <p class="text-muted">Our unwavering commitment to "Patient First" philosophy ensures cutting-edge solutions for your facility.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <footer>
+        <div class="container">
+            <div class="row g-4 mb-5">
+                <div class="col-lg-4">
+                    <h3 class="fw-bold mb-4">Nayesha Healthcare</h3>
+                    <p class="text-white-50">Transforming healthcare infrastructure and management with 10+ years of domain expertise.</p>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="fw-bold mb-4">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Hospital Designing</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">NABH Accreditation</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">HR Recruitment</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="fw-bold mb-4">Contact Us</h5>
+                    <p class="mb-1 text-white-50"><i class="bi bi-geo-alt me-2"></i> Maharashtra, India</p>
+                    <p class="mb-1 text-white-50"><i class="bi bi-envelope me-2"></i> info@nayesha.com</p>
+                    <p class="mb-1 text-white-50"><i class="bi bi-telephone me-2"></i> +91 8454831188</p>
+                </div>
+            </div>
+            <hr class="border-secondary">
+            <div class="text-center text-white-50 pt-3">
+                <small>© 2026 Nayesha Healthcare Pvt. Ltd. | Quality Care With Personal Touch</small>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
